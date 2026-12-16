@@ -55,4 +55,7 @@ public class Product {
         System.out.println("Quantity: " + quantity);
         System.out.println("-------------------------");
     }
+    public void updateProductName(String name) {
+    this.productName = name;
+    }
 }
