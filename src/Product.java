@@ -3,7 +3,7 @@ public class Product {
 
     private int productId;
     private String productName;
-    private double price=1000;
+    private double price=2000;
     private int quantity;
 
     // Constructor
