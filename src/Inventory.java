@@ -104,4 +104,13 @@ public class Inventory {
     public ArrayList<Product> getProducts() {
         return products;
     }
+    public void displayTotalStock() {
+    int total = 0;
+
+    for (Product p : products) {
+        total += p.getQuantity();
+    }
+
+    System.out.println("Total Stock: " + total);
+}
 }
