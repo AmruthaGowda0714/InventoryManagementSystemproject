@@ -49,7 +49,7 @@ public class Product {
     // Display product details
     public void displayProduct() {
 
-        System.out.println("Product ID: " + productId);
+        System.out.println("Products ID: " + productId);
         System.out.println("Product Name: " + productName);
         System.out.println("Price: Rs. " + price);
         System.out.println("Quantity: " + quantity);
