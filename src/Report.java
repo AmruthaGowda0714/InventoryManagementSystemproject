@@ -16,7 +16,7 @@ public class Report {
 
             if (p.getQuantity() < minimumStock) {
 
-                System.out.println("Product ID: " + p.getProductId());
+                System.out.println("Products ID: " + p.getProductId());
                 System.out.println("Product Name: " + p.getProductName());
                 System.out.println("Available Stock: " + p.getQuantity());
                 System.out.println("--------------------------------");
