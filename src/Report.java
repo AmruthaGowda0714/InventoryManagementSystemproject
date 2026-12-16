@@ -31,4 +31,7 @@ public class Report {
 
         System.out.println("======================================");
     }
+    public void displayReportTitle() {
+    System.out.println("INVENTORY STOCK REPORT");
+}
 }
