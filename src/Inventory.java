@@ -67,7 +67,7 @@ public class Inventory {
 
         if (p != null && amount > 0) {
 
-            p.setQuantity(p.getQuantity() - amount);
+            p.setQuantity(p.getQuantity() + amount);
 
             System.out.println("Stock increased successfully!");
             System.out.println("Available Stock: " + p.getQuantity());
